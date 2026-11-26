@@ -134,7 +134,8 @@ window.RESTAURANTES = [
                 "fijo": true,
                 "oculto": true
               }
-            ]
+            ],
+            "imagen": "img/productos/la-clasic.jpg"
           },
           {
             "id": "A-HAM-002",
@@ -180,7 +181,8 @@ window.RESTAURANTES = [
                 "fijo": true,
                 "oculto": true
               }
-            ]
+            ],
+            "imagen": "img/productos/hard-bacon.jpg"
           },
           {
             "id": "A-HAM-003",
@@ -226,7 +228,8 @@ window.RESTAURANTES = [
                 "fijo": true,
                 "oculto": true
               }
-            ]
+            ],
+            "imagen": "img/productos/doble-hard.jpg"
           },
           {
             "id": "A-HAM-004",
@@ -275,7 +278,8 @@ window.RESTAURANTES = [
                 "fijo": true,
                 "oculto": true
               }
-            ]
+            ],
+            "imagen": "img/productos/chicken-hard.jpg"
           },
           {
             "id": "A-HAM-005",
@@ -408,7 +412,8 @@ window.RESTAURANTES = [
                 "fijo": true,
                 "oculto": true
               }
-            ]
+            ],
+            "imagen": "img/productos/doble-smash.jpg"
           },
           {
             "id": "A-HAM-008",
