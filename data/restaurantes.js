@@ -21,46 +21,58 @@ window.RESTAURANTES = [
     "abierto": true,
     "soloDomicilio": true,
     "horario": [
-      { "dias": ["lun", "mar", "mie", "jue", "vie", "sab", "dom"], "desde": "16:00", "hasta": "23:00" }
+      {
+        "dias": [
+          "lun",
+          "mar",
+          "mie",
+          "jue",
+          "vie",
+          "sab",
+          "dom"
+        ],
+        "desde": "16:00",
+        "hasta": "23:00"
+      }
     ],
     "domicilioAparte": true,
     "costoDomicilio": 0,
     "pedidoMinimo": 0,
     "adicionales": [
       {
-        "id": "ad-carne",
-        "nombre": "Carne de res 150 g",
-        "precio": 7000
-      },
-      {
-        "id": "ad-tocineta",
-        "nombre": "Tocineta",
-        "precio": 3000
+        "id": "ad-mozzarella",
+        "nombre": "Queso mozzarella",
+        "precio": 2000
       },
       {
         "id": "ad-cheddar",
         "nombre": "Queso cheddar",
-        "precio": 2500
+        "precio": 2000
       },
       {
-        "id": "ad-mozzarella",
-        "nombre": "Queso mozzarella",
-        "precio": 2500
+        "id": "ad-tocineta",
+        "nombre": "Tocineta",
+        "precio": 2000
       },
       {
         "id": "ad-cebolla",
         "nombre": "Cebolla caramelizada",
-        "precio": 2000
+        "precio": 1000
       },
       {
-        "id": "ad-pepinillos",
-        "nombre": "Pepinillos",
-        "precio": 2000
+        "id": "ad-carne",
+        "nombre": "Carne de res 150 g",
+        "precio": 6000
       },
       {
         "id": "ad-salsa",
-        "nombre": "Salsa de la casa extra",
-        "precio": 1500
+        "nombre": "Salsas extra",
+        "precio": 1000
+      },
+      {
+        "id": "ad-pepinillos",
+        "nombre": "Pepinillos extra",
+        "precio": 1000
       }
     ],
     "maxPorAdicional": 3,
@@ -98,10 +110,12 @@ window.RESTAURANTES = [
                 "oculto": true
               },
               {
-                "nombre": "Queso mozzarella"
+                "nombre": "Queso mozzarella",
+                "fijo": true
               },
               {
-                "nombre": "Queso cheddar"
+                "nombre": "Queso cheddar",
+                "fijo": true
               },
               {
                 "nombre": "Cebolla caramelizada"
@@ -138,10 +152,12 @@ window.RESTAURANTES = [
                 "oculto": true
               },
               {
-                "nombre": "Queso mozzarella"
+                "nombre": "Queso mozzarella",
+                "fijo": true
               },
               {
-                "nombre": "Queso cheddar"
+                "nombre": "Queso cheddar",
+                "fijo": true
               },
               {
                 "nombre": "Cebolla caramelizada"
@@ -153,7 +169,8 @@ window.RESTAURANTES = [
                 "nombre": "Lechuga"
               },
               {
-                "nombre": "Tocino (2 unidades)"
+                "nombre": "Tocino (2 unidades)",
+                "fijo": true
               },
               {
                 "nombre": "Salsa R"
@@ -181,10 +198,12 @@ window.RESTAURANTES = [
                 "oculto": true
               },
               {
-                "nombre": "Doble queso mozzarella"
+                "nombre": "Doble queso mozzarella",
+                "fijo": true
               },
               {
-                "nombre": "Doble queso cheddar"
+                "nombre": "Doble queso cheddar",
+                "fijo": true
               },
               {
                 "nombre": "Cebolla caramelizada"
@@ -196,7 +215,8 @@ window.RESTAURANTES = [
                 "nombre": "Lechuga"
               },
               {
-                "nombre": "Tocineta"
+                "nombre": "Tocineta",
+                "fijo": true
               },
               {
                 "nombre": "Salsa R"
@@ -228,10 +248,12 @@ window.RESTAURANTES = [
                 "oculto": true
               },
               {
-                "nombre": "Queso mozzarella"
+                "nombre": "Queso mozzarella",
+                "fijo": true
               },
               {
-                "nombre": "Queso cheddar"
+                "nombre": "Queso cheddar",
+                "fijo": true
               },
               {
                 "nombre": "Cebolla caramelizada"
@@ -275,13 +297,16 @@ window.RESTAURANTES = [
                 "oculto": true
               },
               {
-                "nombre": "Doble queso mozzarella"
+                "nombre": "Doble queso mozzarella",
+                "fijo": true
               },
               {
-                "nombre": "Doble queso cheddar"
+                "nombre": "Doble queso cheddar",
+                "fijo": true
               },
               {
-                "nombre": "Tocineta"
+                "nombre": "Tocineta",
+                "fijo": true
               },
               {
                 "nombre": "Cebolla caramelizada"
@@ -297,7 +322,8 @@ window.RESTAURANTES = [
                 "fijo": true,
                 "oculto": true
               }
-            ]
+            ],
+            "imagen": "img/productos/the-hard-burger.jpg"
           },
           {
             "id": "A-HAM-006",
@@ -315,10 +341,12 @@ window.RESTAURANTES = [
                 "oculto": true
               },
               {
-                "nombre": "Doble queso cheddar"
+                "nombre": "Doble queso cheddar",
+                "fijo": true
               },
               {
-                "nombre": "Tocineta"
+                "nombre": "Tocineta",
+                "fijo": true
               },
               {
                 "nombre": "Pepinillos"
@@ -337,7 +365,8 @@ window.RESTAURANTES = [
                 "fijo": true,
                 "oculto": true
               }
-            ]
+            ],
+            "imagen": "img/productos/the-smash.jpg"
           },
           {
             "id": "A-HAM-007",
@@ -355,10 +384,12 @@ window.RESTAURANTES = [
                 "oculto": true
               },
               {
-                "nombre": "Cuádruple queso cheddar"
+                "nombre": "Cuádruple queso cheddar",
+                "fijo": true
               },
               {
-                "nombre": "Tocineta"
+                "nombre": "Tocineta",
+                "fijo": true
               },
               {
                 "nombre": "Pepinillos"
@@ -395,10 +426,12 @@ window.RESTAURANTES = [
                 "oculto": true
               },
               {
-                "nombre": "Queso mozzarella"
+                "nombre": "Queso mozzarella",
+                "fijo": true
               },
               {
-                "nombre": "Queso cheddar"
+                "nombre": "Queso cheddar",
+                "fijo": true
               },
               {
                 "nombre": "Cebolla caramelizada"
@@ -410,10 +443,12 @@ window.RESTAURANTES = [
                 "nombre": "Lechuga"
               },
               {
-                "nombre": "Queso crema de tocineta"
+                "nombre": "Queso crema de tocineta",
+                "fijo": true
               },
               {
-                "nombre": "Mermelada de frutos rojos"
+                "nombre": "Mermelada de frutos rojos",
+                "fijo": true
               },
               {
                 "nombre": "Salsa R"
@@ -441,7 +476,7 @@ window.RESTAURANTES = [
             "disponible": true,
             "ingredientes": [
               {
-                "nombre": "Pollo D 150 g",
+                "nombre": "Pollo desmechado 150 g",
                 "fijo": true
               },
               {
@@ -450,10 +485,12 @@ window.RESTAURANTES = [
                 "oculto": true
               },
               {
-                "nombre": "Jamón"
+                "nombre": "Jamón",
+                "fijo": true
               },
               {
-                "nombre": "Queso mozzarella"
+                "nombre": "Queso mozzarella",
+                "fijo": true
               },
               {
                 "nombre": "Cebolla caramelizada"
@@ -473,7 +510,8 @@ window.RESTAURANTES = [
               {
                 "nombre": "Salsa M"
               }
-            ]
+            ],
+            "imagen": "img/productos/sandwich-pollo.jpg"
           },
           {
             "id": "A-SAN-002",
@@ -491,10 +529,12 @@ window.RESTAURANTES = [
                 "oculto": true
               },
               {
-                "nombre": "Jamón"
+                "nombre": "Jamón",
+                "fijo": true
               },
               {
-                "nombre": "Queso mozzarella"
+                "nombre": "Queso mozzarella",
+                "fijo": true
               },
               {
                 "nombre": "Cebolla caramelizada"
@@ -514,7 +554,8 @@ window.RESTAURANTES = [
               {
                 "nombre": "Salsa M"
               }
-            ]
+            ],
+            "imagen": "img/productos/sandwich-pulled-pork.jpg"
           },
           {
             "id": "A-SAN-003",
@@ -523,7 +564,7 @@ window.RESTAURANTES = [
             "disponible": true,
             "ingredientes": [
               {
-                "nombre": "Pollo D 75 g",
+                "nombre": "Pollo desmechado 75 g",
                 "fijo": true
               },
               {
@@ -536,10 +577,12 @@ window.RESTAURANTES = [
                 "oculto": true
               },
               {
-                "nombre": "Jamón"
+                "nombre": "Jamón",
+                "fijo": true
               },
               {
-                "nombre": "Queso mozzarella"
+                "nombre": "Queso mozzarella",
+                "fijo": true
               },
               {
                 "nombre": "Cebolla caramelizada"
@@ -558,6 +601,942 @@ window.RESTAURANTES = [
               },
               {
                 "nombre": "Salsa M"
+              }
+            ],
+            "imagen": "img/productos/sandwich-mixto.jpg"
+          }
+        ]
+      },
+      {
+        "id": "salchipapas",
+        "nombre": "Salchipapas",
+        "productos": [
+          {
+            "id": "SP-001",
+            "nombre": "Salchipapa Personal Clásica",
+            "precio": 22000,
+            "disponible": true,
+            "adicionales": false,
+            "ingredientes": [
+              {
+                "nombre": "Papa francesa",
+                "fijo": true
+              },
+              {
+                "nombre": "Salchicha",
+                "fijo": true
+              },
+              {
+                "nombre": "Butifarra",
+                "fijo": true
+              },
+              {
+                "nombre": "Chorizo",
+                "fijo": true
+              },
+              {
+                "nombre": "Queso costeño",
+                "fijo": true
+              },
+              {
+                "nombre": "Lechuga"
+              },
+              {
+                "nombre": "Papita ripio"
+              },
+              {
+                "nombre": "Salsa tártara"
+              },
+              {
+                "nombre": "Salsa de piña"
+              }
+            ],
+            "porciones": "Para 1 persona",
+            "imagen": "img/productos/salchipapa.jpg"
+          },
+          {
+            "id": "SP-002",
+            "nombre": "Salchipapa Clásica con Pollo",
+            "precio": 26500,
+            "disponible": true,
+            "adicionales": false,
+            "ingredientes": [
+              {
+                "nombre": "Papa francesa",
+                "fijo": true
+              },
+              {
+                "nombre": "Salchicha",
+                "fijo": true
+              },
+              {
+                "nombre": "Butifarra",
+                "fijo": true
+              },
+              {
+                "nombre": "Chorizo",
+                "fijo": true
+              },
+              {
+                "nombre": "Pollo desmechado",
+                "fijo": true
+              },
+              {
+                "nombre": "Queso costeño",
+                "fijo": true
+              },
+              {
+                "nombre": "Lechuga"
+              },
+              {
+                "nombre": "Papita ripio"
+              },
+              {
+                "nombre": "Salsa tártara"
+              },
+              {
+                "nombre": "Salsa de piña"
+              }
+            ],
+            "porciones": "Para 1 persona",
+            "imagen": "img/productos/salchipapa.jpg"
+          },
+          {
+            "id": "SP-003",
+            "nombre": "Salchipapa Pollo y Cerdo",
+            "precio": 27500,
+            "disponible": true,
+            "adicionales": false,
+            "ingredientes": [
+              {
+                "nombre": "Papa francesa",
+                "fijo": true
+              },
+              {
+                "nombre": "Maíz dulce"
+              },
+              {
+                "nombre": "Salchicha",
+                "fijo": true
+              },
+              {
+                "nombre": "Butifarra",
+                "fijo": true
+              },
+              {
+                "nombre": "Chorizo",
+                "fijo": true
+              },
+              {
+                "nombre": "Pollo desmechado",
+                "fijo": true
+              },
+              {
+                "nombre": "Cerdo desmechado",
+                "fijo": true
+              },
+              {
+                "nombre": "Queso costeño",
+                "fijo": true
+              },
+              {
+                "nombre": "Lechuga"
+              },
+              {
+                "nombre": "Papita ripio"
+              },
+              {
+                "nombre": "Salsa tártara"
+              },
+              {
+                "nombre": "Salsa de piña"
+              }
+            ],
+            "porciones": "Para 1 persona",
+            "imagen": "img/productos/salchipapa.jpg"
+          },
+          {
+            "id": "SP-004",
+            "nombre": "Salchipapa Especial BBQ",
+            "precio": 32000,
+            "disponible": true,
+            "adicionales": false,
+            "ingredientes": [
+              {
+                "nombre": "Papa francesa",
+                "fijo": true
+              },
+              {
+                "nombre": "Maíz dulce"
+              },
+              {
+                "nombre": "Salchicha",
+                "fijo": true
+              },
+              {
+                "nombre": "Butifarra",
+                "fijo": true
+              },
+              {
+                "nombre": "Chorizo",
+                "fijo": true
+              },
+              {
+                "nombre": "Pollo desmechado",
+                "fijo": true
+              },
+              {
+                "nombre": "Cerdo desmechado",
+                "fijo": true
+              },
+              {
+                "nombre": "Cerdo BBQ",
+                "fijo": true
+              },
+              {
+                "nombre": "Tocineta",
+                "fijo": true
+              },
+              {
+                "nombre": "Queso costeño",
+                "fijo": true
+              },
+              {
+                "nombre": "Lechuga"
+              },
+              {
+                "nombre": "Papita ripio"
+              },
+              {
+                "nombre": "Salsa tártara"
+              },
+              {
+                "nombre": "Salsa de piña"
+              }
+            ],
+            "porciones": "Para 1 persona",
+            "imagen": "img/productos/salchipapa.jpg"
+          },
+          {
+            "id": "SP-005",
+            "nombre": "Salchipapa Pollo x2",
+            "precio": 53000,
+            "disponible": true,
+            "adicionales": false,
+            "ingredientes": [
+              {
+                "nombre": "Papa francesa",
+                "fijo": true
+              },
+              {
+                "nombre": "Salchicha",
+                "fijo": true
+              },
+              {
+                "nombre": "Butifarra",
+                "fijo": true
+              },
+              {
+                "nombre": "Chorizo",
+                "fijo": true
+              },
+              {
+                "nombre": "Pollo desmechado",
+                "fijo": true
+              },
+              {
+                "nombre": "Queso costeño",
+                "fijo": true
+              },
+              {
+                "nombre": "Lechuga"
+              },
+              {
+                "nombre": "Papita ripio"
+              },
+              {
+                "nombre": "Salsa tártara"
+              },
+              {
+                "nombre": "Salsa de piña"
+              }
+            ],
+            "porciones": "Para 2 personas",
+            "imagen": "img/productos/salchipapa.jpg"
+          },
+          {
+            "id": "SP-006",
+            "nombre": "Salchipapa Pollo y Cerdo x2",
+            "precio": 54500,
+            "disponible": true,
+            "adicionales": false,
+            "ingredientes": [
+              {
+                "nombre": "Papa francesa",
+                "fijo": true
+              },
+              {
+                "nombre": "Maíz dulce"
+              },
+              {
+                "nombre": "Salchicha",
+                "fijo": true
+              },
+              {
+                "nombre": "Butifarra",
+                "fijo": true
+              },
+              {
+                "nombre": "Chorizo",
+                "fijo": true
+              },
+              {
+                "nombre": "Pollo desmechado",
+                "fijo": true
+              },
+              {
+                "nombre": "Cerdo desmechado",
+                "fijo": true
+              },
+              {
+                "nombre": "Queso costeño",
+                "fijo": true
+              },
+              {
+                "nombre": "Lechuga"
+              },
+              {
+                "nombre": "Papita ripio"
+              },
+              {
+                "nombre": "Salsa tártara"
+              },
+              {
+                "nombre": "Salsa de piña"
+              }
+            ],
+            "porciones": "Para 2 personas",
+            "imagen": "img/productos/salchipapa.jpg"
+          },
+          {
+            "id": "SP-007",
+            "nombre": "Salchipapa Especial BBQ x2",
+            "precio": 63500,
+            "disponible": true,
+            "adicionales": false,
+            "ingredientes": [
+              {
+                "nombre": "Papa francesa",
+                "fijo": true
+              },
+              {
+                "nombre": "Maíz dulce"
+              },
+              {
+                "nombre": "Salchicha",
+                "fijo": true
+              },
+              {
+                "nombre": "Butifarra",
+                "fijo": true
+              },
+              {
+                "nombre": "Chorizo",
+                "fijo": true
+              },
+              {
+                "nombre": "Pollo desmechado",
+                "fijo": true
+              },
+              {
+                "nombre": "Cerdo desmechado",
+                "fijo": true
+              },
+              {
+                "nombre": "Cerdo BBQ",
+                "fijo": true
+              },
+              {
+                "nombre": "Tocineta",
+                "fijo": true
+              },
+              {
+                "nombre": "Queso costeño",
+                "fijo": true
+              },
+              {
+                "nombre": "Lechuga"
+              },
+              {
+                "nombre": "Papita ripio"
+              },
+              {
+                "nombre": "Salsa tártara"
+              },
+              {
+                "nombre": "Salsa de piña"
+              }
+            ],
+            "porciones": "Para 2 personas",
+            "imagen": "img/productos/salchipapa.jpg"
+          },
+          {
+            "id": "SP-008",
+            "nombre": "Salchipapa Pollo y Cerdo x3",
+            "precio": 82000,
+            "disponible": true,
+            "adicionales": false,
+            "ingredientes": [
+              {
+                "nombre": "Papa francesa",
+                "fijo": true
+              },
+              {
+                "nombre": "Maíz dulce"
+              },
+              {
+                "nombre": "Salchicha",
+                "fijo": true
+              },
+              {
+                "nombre": "Butifarra",
+                "fijo": true
+              },
+              {
+                "nombre": "Chorizo",
+                "fijo": true
+              },
+              {
+                "nombre": "Pollo desmechado",
+                "fijo": true
+              },
+              {
+                "nombre": "Cerdo desmechado",
+                "fijo": true
+              },
+              {
+                "nombre": "Queso costeño",
+                "fijo": true
+              },
+              {
+                "nombre": "Lechuga"
+              },
+              {
+                "nombre": "Papita ripio"
+              },
+              {
+                "nombre": "Salsa tártara"
+              },
+              {
+                "nombre": "Salsa de piña"
+              }
+            ],
+            "porciones": "Para 3 personas",
+            "imagen": "img/productos/salchipapa.jpg"
+          },
+          {
+            "id": "SP-009",
+            "nombre": "Salchipapa Carne Molida x3",
+            "precio": 89000,
+            "disponible": true,
+            "adicionales": false,
+            "ingredientes": [
+              {
+                "nombre": "Papa francesa",
+                "fijo": true
+              },
+              {
+                "nombre": "Maíz dulce"
+              },
+              {
+                "nombre": "Salchicha",
+                "fijo": true
+              },
+              {
+                "nombre": "Butifarra",
+                "fijo": true
+              },
+              {
+                "nombre": "Chorizo",
+                "fijo": true
+              },
+              {
+                "nombre": "Pollo desmechado",
+                "fijo": true
+              },
+              {
+                "nombre": "Carne molida",
+                "fijo": true
+              },
+              {
+                "nombre": "Queso costeño",
+                "fijo": true
+              },
+              {
+                "nombre": "Lechuga"
+              },
+              {
+                "nombre": "Papita ripio"
+              },
+              {
+                "nombre": "Salsa tártara"
+              },
+              {
+                "nombre": "Salsa de piña"
+              }
+            ],
+            "porciones": "Para 3 personas",
+            "imagen": "img/productos/salchipapa.jpg"
+          },
+          {
+            "id": "SP-010",
+            "nombre": "Salchipapa Especial BBQ x3",
+            "precio": 95500,
+            "disponible": true,
+            "adicionales": false,
+            "ingredientes": [
+              {
+                "nombre": "Papa francesa",
+                "fijo": true
+              },
+              {
+                "nombre": "Maíz dulce"
+              },
+              {
+                "nombre": "Salchicha",
+                "fijo": true
+              },
+              {
+                "nombre": "Butifarra",
+                "fijo": true
+              },
+              {
+                "nombre": "Chorizo",
+                "fijo": true
+              },
+              {
+                "nombre": "Pollo desmechado",
+                "fijo": true
+              },
+              {
+                "nombre": "Cerdo desmechado",
+                "fijo": true
+              },
+              {
+                "nombre": "Cerdo BBQ",
+                "fijo": true
+              },
+              {
+                "nombre": "Tocineta",
+                "fijo": true
+              },
+              {
+                "nombre": "Queso costeño",
+                "fijo": true
+              },
+              {
+                "nombre": "Lechuga"
+              },
+              {
+                "nombre": "Papita ripio"
+              },
+              {
+                "nombre": "Salsa tártara"
+              },
+              {
+                "nombre": "Salsa de piña"
+              }
+            ],
+            "porciones": "Para 3 personas",
+            "imagen": "img/productos/salchipapa.jpg"
+          },
+          {
+            "id": "SP-011",
+            "nombre": "Salchipapa Pollo y Cerdo x4",
+            "precio": 109000,
+            "disponible": true,
+            "adicionales": false,
+            "ingredientes": [
+              {
+                "nombre": "Papa francesa",
+                "fijo": true
+              },
+              {
+                "nombre": "Maíz dulce"
+              },
+              {
+                "nombre": "Salchicha",
+                "fijo": true
+              },
+              {
+                "nombre": "Butifarra",
+                "fijo": true
+              },
+              {
+                "nombre": "Chorizo",
+                "fijo": true
+              },
+              {
+                "nombre": "Pollo desmechado",
+                "fijo": true
+              },
+              {
+                "nombre": "Cerdo desmechado",
+                "fijo": true
+              },
+              {
+                "nombre": "Queso costeño",
+                "fijo": true
+              },
+              {
+                "nombre": "Lechuga"
+              },
+              {
+                "nombre": "Papita ripio"
+              },
+              {
+                "nombre": "Salsa tártara"
+              },
+              {
+                "nombre": "Salsa de piña"
+              }
+            ],
+            "porciones": "Para 4 personas",
+            "imagen": "img/productos/salchipapa.jpg"
+          },
+          {
+            "id": "SP-012",
+            "nombre": "Salchipapa Pollo, Cerdo y Carne x4",
+            "precio": 130500,
+            "disponible": true,
+            "adicionales": false,
+            "ingredientes": [
+              {
+                "nombre": "Papa francesa",
+                "fijo": true
+              },
+              {
+                "nombre": "Maíz dulce"
+              },
+              {
+                "nombre": "Salchicha",
+                "fijo": true
+              },
+              {
+                "nombre": "Butifarra",
+                "fijo": true
+              },
+              {
+                "nombre": "Chorizo",
+                "fijo": true
+              },
+              {
+                "nombre": "Pollo desmechado",
+                "fijo": true
+              },
+              {
+                "nombre": "Cerdo desmechado",
+                "fijo": true
+              },
+              {
+                "nombre": "Carne molida",
+                "fijo": true
+              },
+              {
+                "nombre": "Queso costeño",
+                "fijo": true
+              },
+              {
+                "nombre": "Lechuga"
+              },
+              {
+                "nombre": "Papita ripio"
+              },
+              {
+                "nombre": "Salsa tártara"
+              },
+              {
+                "nombre": "Salsa de piña"
+              }
+            ],
+            "porciones": "Para 4 personas",
+            "imagen": "img/productos/salchipapa.jpg"
+          },
+          {
+            "id": "SP-013",
+            "nombre": "Salchipapa Especial BBQ x4",
+            "precio": 127000,
+            "disponible": true,
+            "adicionales": false,
+            "ingredientes": [
+              {
+                "nombre": "Papa francesa",
+                "fijo": true
+              },
+              {
+                "nombre": "Maíz dulce"
+              },
+              {
+                "nombre": "Salchicha",
+                "fijo": true
+              },
+              {
+                "nombre": "Butifarra",
+                "fijo": true
+              },
+              {
+                "nombre": "Chorizo",
+                "fijo": true
+              },
+              {
+                "nombre": "Pollo desmechado",
+                "fijo": true
+              },
+              {
+                "nombre": "Cerdo desmechado",
+                "fijo": true
+              },
+              {
+                "nombre": "Cerdo BBQ",
+                "fijo": true
+              },
+              {
+                "nombre": "Tocineta",
+                "fijo": true
+              },
+              {
+                "nombre": "Queso costeño",
+                "fijo": true
+              },
+              {
+                "nombre": "Lechuga"
+              },
+              {
+                "nombre": "Papita ripio"
+              },
+              {
+                "nombre": "Salsa tártara"
+              },
+              {
+                "nombre": "Salsa de piña"
+              }
+            ],
+            "porciones": "Para 4 personas",
+            "imagen": "img/productos/salchipapa.jpg"
+          }
+        ]
+      },
+      {
+        "id": "perros",
+        "nombre": "Perros calientes",
+        "productos": [
+          {
+            "id": "PC-001",
+            "nombre": "Perro Clásico",
+            "precio": 16000,
+            "disponible": true,
+            "adicionales": false,
+            "ingredientes": [
+              {
+                "nombre": "Pan",
+                "fijo": true,
+                "oculto": true
+              },
+              {
+                "nombre": "Salchicha",
+                "fijo": true
+              },
+              {
+                "nombre": "Queso mozzarella",
+                "fijo": true
+              },
+              {
+                "nombre": "Cebolla"
+              },
+              {
+                "nombre": "Lechuga"
+              },
+              {
+                "nombre": "Papita ripio"
+              },
+              {
+                "nombre": "Salsa tártara"
+              }
+            ]
+          },
+          {
+            "id": "PC-002",
+            "nombre": "Perro Ranchero con Tocineta",
+            "precio": 26500,
+            "disponible": true,
+            "adicionales": false,
+            "ingredientes": [
+              {
+                "nombre": "Pan",
+                "fijo": true,
+                "oculto": true
+              },
+              {
+                "nombre": "Salchicha ranchera",
+                "fijo": true
+              },
+              {
+                "nombre": "Tocineta",
+                "fijo": true
+              },
+              {
+                "nombre": "Queso mozzarella",
+                "fijo": true
+              },
+              {
+                "nombre": "Cebolla"
+              },
+              {
+                "nombre": "Lechuga"
+              },
+              {
+                "nombre": "Papita ripio"
+              },
+              {
+                "nombre": "Salsa tártara"
+              }
+            ]
+          },
+          {
+            "id": "PC-003",
+            "nombre": "Perro Clásico Mozzarella Fundida",
+            "precio": 20000,
+            "disponible": true,
+            "adicionales": false,
+            "ingredientes": [
+              {
+                "nombre": "Pan",
+                "fijo": true,
+                "oculto": true
+              },
+              {
+                "nombre": "Salchicha",
+                "fijo": true
+              },
+              {
+                "nombre": "Tocineta",
+                "fijo": true
+              },
+              {
+                "nombre": "Queso mozzarella",
+                "fijo": true
+              },
+              {
+                "nombre": "Cebolla"
+              },
+              {
+                "nombre": "Lechuga"
+              },
+              {
+                "nombre": "Papita ripio"
+              },
+              {
+                "nombre": "Salsa tártara"
+              }
+            ]
+          },
+          {
+            "id": "PC-004",
+            "nombre": "Planchiperro",
+            "precio": 21000,
+            "disponible": true,
+            "adicionales": false,
+            "ingredientes": [
+              {
+                "nombre": "Pan",
+                "fijo": true,
+                "oculto": true
+              },
+              {
+                "nombre": "Salchicha",
+                "fijo": true
+              },
+              {
+                "nombre": "Pollo desmechado",
+                "fijo": true
+              },
+              {
+                "nombre": "Cerdo desmechado",
+                "fijo": true
+              },
+              {
+                "nombre": "Queso mozzarella",
+                "fijo": true
+              },
+              {
+                "nombre": "Papita ripio"
+              },
+              {
+                "nombre": "Salsa tártara"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "desgranados",
+        "nombre": "Desgranados",
+        "productos": [
+          {
+            "id": "DG-001",
+            "nombre": "Desgranado de Pollo",
+            "precio": 14000,
+            "disponible": true,
+            "adicionales": false,
+            "ingredientes": [
+              {
+                "nombre": "Maíz dulce",
+                "fijo": true
+              },
+              {
+                "nombre": "Pollo desmechado",
+                "fijo": true
+              },
+              {
+                "nombre": "Queso mozzarella",
+                "fijo": true
+              },
+              {
+                "nombre": "Papita ripio"
+              },
+              {
+                "nombre": "Salsa tártara"
+              }
+            ]
+          },
+          {
+            "id": "DG-002",
+            "nombre": "Desgranado Pollo y Cerdo",
+            "precio": 17000,
+            "disponible": true,
+            "adicionales": false,
+            "ingredientes": [
+              {
+                "nombre": "Maíz dulce",
+                "fijo": true
+              },
+              {
+                "nombre": "Pollo desmechado",
+                "fijo": true
+              },
+              {
+                "nombre": "Cerdo desmechado",
+                "fijo": true
+              },
+              {
+                "nombre": "Queso mozzarella",
+                "fijo": true
+              },
+              {
+                "nombre": "Papita ripio"
+              },
+              {
+                "nombre": "Salsa tártara"
               }
             ]
           }

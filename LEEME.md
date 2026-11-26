@@ -23,6 +23,10 @@ Es JavaScript: respeta las comillas `"`, las comas `,` y las llaves `{ }`.
 
 - Precio de un producto: `"precio": 24900` (sin puntos ni $).
 - Agotado: `"disponible": false`.
+- Foto de un producto: guarda la imagen en `img/productos/` (ideal: .jpg de unos 900 px de ancho)
+  y ponle al producto `"imagen": "img/productos/nombre-de-la-foto.jpg"`.
+- Ingrediente que el cliente puede quitar: sin `"fijo"`. Que no se puede quitar: `"fijo": true`.
+- Producto sin adicionales: `"adicionales": false`.
 - Número de WhatsApp que recibe los pedidos: `"whatsapp": "573185255540"` (57 + número).
 - Horario: `"horario": [{ "dias": ["lun", …, "dom"], "desde": "16:00", "hasta": "23:00" }]` (formato 24 h).
   La página muestra sola **Abierto** o **Cerrado** según la hora de Colombia, y si está cerrado

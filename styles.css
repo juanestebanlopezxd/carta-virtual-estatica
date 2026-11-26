@@ -238,3 +238,13 @@ button { cursor: pointer; }
 .cabecera:has(.logo-ancho) .horario-txt { text-align: center; }
 .aviso-cerrado { margin: 14px 0 0; background: #fde8e8; color: var(--error); border-radius: 12px; padding: 12px 14px; font-weight: 600; font-size: 14px; text-align: center; line-height: 1.45; }
 .cerrado-ahora .mas-solo, .cerrado-ahora .contador button, .cerrado-ahora #barra { opacity: .4; pointer-events: none; }
+
+/* ---------- Fotos de productos ---------- */
+.producto .media { position: relative; flex: none; align-self: center; }
+.producto .media .foto { display: block; width: 108px; height: 108px; border-radius: 12px; object-fit: cover; }
+.producto .media .agregar-wrap { position: absolute; right: -6px; bottom: -6px; }
+.producto .media .contador { position: absolute; right: -6px; bottom: -8px; background: var(--tarjeta); border-radius: 12px; padding: 2px; box-shadow: 0 2px 8px rgba(0,0,0,.2); }
+.producto .media .mas-solo { box-shadow: 0 2px 8px rgba(0,0,0,.3); }
+.producto .media .agotado-txt { position: absolute; left: 0; right: 0; bottom: 6px; text-align: center; background: rgba(255,255,255,.9); }
+.p-foto { display: block; width: 100%; aspect-ratio: 3 / 2; object-fit: cover; border-radius: 16px; margin: 4px 0 12px; }
+.porciones { display: inline-block; font-size: 12px; font-weight: 700; background: #efe9e3; border-radius: 99px; padding: 2px 9px; margin-top: 4px; }

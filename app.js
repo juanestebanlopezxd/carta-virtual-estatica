@@ -124,24 +124,27 @@ function pintarMenu() {
       <h2>${esc(c.nombre)}</h2>
       ${c.productos.map((p) => {
         const desc = p.descripcion || visibles(p).map((i, n) => (n ? i.nombre[0].toLowerCase() + i.nombre.slice(1) : i.nombre)).join(', ');
+        const boton = !p.disponible
+          ? '<span class="agotado-txt">Agotado</span>'
+          : personalizable(p)
+            ? `<div class="agregar-wrap"><span class="insignia oculto" data-insignia="${esc(p.id)}"></span><button class="mas-solo" data-abrir="${esc(p.id)}" aria-label="Agregar">+</button></div>`
+            : `<div class="contador" data-simple="${esc(p.id)}">
+                 <button class="menos oculto" data-paso="-1" aria-label="Quitar">−</button>
+                 <span class="oculto">0</span>
+                 <button data-paso="1" aria-label="Agregar">+</button>
+               </div>`;
         return `
         <article data-producto="${esc(p.id)}" class="producto${p.disponible ? '' : ' agotado'}" ${p.disponible && personalizable(p) ? `data-abrir="${esc(p.id)}"` : ''}>
-          ${p.imagen ? `<img class="foto" src="${esc(p.imagen)}" alt="" loading="lazy">` : ''}
           <div class="info">
             <h3>${esc(p.nombre)}</h3>
+            ${p.porciones ? `<span class="porciones">👥 ${esc(p.porciones)}</span>` : ''}
             <p>${esc(desc)}</p>
             <span class="precio">${pesos(p.precio)}</span>
             ${p.disponible && personalizable(p) ? '<span class="personalizable">Personalizable</span>' : ''}
           </div>
-          ${!p.disponible
-            ? '<span class="agotado-txt">Agotado</span>'
-            : personalizable(p)
-              ? `<div class="agregar-wrap"><span class="insignia oculto" data-insignia="${esc(p.id)}"></span><button class="mas-solo" data-abrir="${esc(p.id)}" aria-label="Agregar">+</button></div>`
-              : `<div class="contador" data-simple="${esc(p.id)}">
-                   <button class="menos oculto" data-paso="-1" aria-label="Quitar">−</button>
-                   <span class="oculto">0</span>
-                   <button data-paso="1" aria-label="Agregar">+</button>
-                 </div>`}
+          ${p.imagen
+            ? `<div class="media"><img class="foto" src="${esc(p.imagen)}" alt="${esc(p.nombre)}" loading="lazy">${boton}</div>`
+            : boton}
         </article>`;
       }).join('')}
     </section>`).join('');
@@ -341,6 +344,8 @@ function abrirProducto(id) {
   const p = producto(id);
   editando = { id, cantidad: 1, sin: new Set(), adicionales: {} };
   $('#p-nombre').textContent = p.nombre;
+  $('#p-foto').classList.toggle('oculto', !p.imagen);
+  if (p.imagen) { $('#p-foto').src = p.imagen; $('#p-foto').alt = p.nombre; }
   $('#p-precio').textContent = pesos(p.precio);
   $('#p-nota').value = '';
 
